@@ -8,7 +8,7 @@ A private preview of the new library site. Every page asks for an access code fi
 - The VM can reach out to: api.groq.com, access.vtuconsortium.com, your SMTP server, database.clamav.net, Docker Hub.
 
 ## 1. Get the code
-    git clone https://github.com/<owner>/<repo>.git msrit-library-portal
+    git clone https://github.com/harshitagrawal2O/msrit-library-portal.git msrit-library-portal
     cd msrit-library-portal
 
 ## 2. First install over plain http (to check it works)
