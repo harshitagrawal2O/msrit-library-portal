@@ -1,0 +1,132 @@
+{
+  "_help": "Photo number (see team-photos contact sheet) per person. Fill map with \"Name | Role\": \"team-kvsNNNNN\". Anything not listed keeps the old photo.",
+  "photos": {
+    "team-kvs03694": {
+      "number": 1,
+      "source": "KVS03694.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03699": {
+      "number": 2,
+      "source": "KVS03699.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03701": {
+      "number": 3,
+      "source": "KVS03701.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03709": {
+      "number": 4,
+      "source": "KVS03709.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03713": {
+      "number": 5,
+      "source": "KVS03713.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03717": {
+      "number": 6,
+      "source": "KVS03717.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03721": {
+      "number": 7,
+      "source": "KVS03721.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03726": {
+      "number": 8,
+      "source": "KVS03726.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03731": {
+      "number": 9,
+      "source": "KVS03731.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03735": {
+      "number": 10,
+      "source": "KVS03735.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03739": {
+      "number": 11,
+      "source": "KVS03739.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03743": {
+      "number": 12,
+      "source": "KVS03743.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03747": {
+      "number": 13,
+      "source": "KVS03747.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03752": {
+      "number": 14,
+      "source": "KVS03752.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03756": {
+      "number": 15,
+      "source": "KVS03756.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03761": {
+      "number": 16,
+      "source": "KVS03761.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03765": {
+      "number": 17,
+      "source": "KVS03765.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03768": {
+      "number": 18,
+      "source": "KVS03768.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03774": {
+      "number": 19,
+      "source": "KVS03774.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs03777": {
+      "number": 20,
+      "source": "KVS03777.jpg",
+      "width": 960,
+      "height": 1200
+    },
+    "team-kvs04190": {
+      "number": 21,
+      "source": "KVS04190.jpg",
+      "width": 960,
+      "height": 1200
+    }
+  },
+  "map": {}
+}

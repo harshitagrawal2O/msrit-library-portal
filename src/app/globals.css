@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/*
+  MSRIT Library design tokens, taken from msrit.edu:
+  indigo header #201e3e, plum nav #ac3b67, orange alert #e46a16,
+  navy headings #17376e, deep footer #191d3d. Georgia display type, Montserrat UI.
+*/
+:root {
+  --paper: #f6f5fa;
+  --paper-2: #ecebf4;
+  --surface: #ffffff;
+  --ink: #17376e;
+  --ink-2: #0f2850;
+  --text: #25263d;
+  --muted: #5d6079;
+  --line: #e1dfec;
+  --line-strong: #c9c6dc;
+  --rose: #ac3b67;
+  --rose-2: #c44c7a;
+  --rose-soft: #f9e9f0;
+  --sky: #2f6ab0;
+  --sky-soft: #e4edf9;
+  --orange: #e46a16;
+  --orange-deep: #b8500c;
+  --gold: #b7862f;
+  --ok: #1f7a4d;
+  --ok-soft: #e3f3ea;
+  --warn: #9a5b00;
+  --on-ink: #ffffff;
+  --on-rose: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1030;
+    --paper-2: #14173b;
+    --surface: #181c45;
+    --ink: #e8eaf8;
+    --ink-2: #c8cce6;
+    --text: #e2e3f1;
+    --muted: #9b9fc0;
+    --line: #272b58;
+    --line-strong: #373c72;
+    --rose: #e27ba2;
+    --rose-2: #ee97b8;
+    --rose-soft: #3a1a2e;
+    --sky: #84b3e6;
+    --sky-soft: #15284a;
+    --orange: #f08a3f;
+    --orange-deep: #c25a10;
+    --gold: #d8ab55;
+    --ok: #5fcf95;
+    --ok-soft: #12301f;
+    --warn: #e3a64a;
+    --on-ink: #0e1030;
+    --on-rose: #1a0b12;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-rose: var(--rose);
+  --color-rose-2: var(--rose-2);
+  --color-rose-soft: var(--rose-soft);
+  --color-sky: var(--sky);
+  --color-sky-soft: var(--sky-soft);
+  --color-orange: var(--orange);
+  --color-orange-deep: var(--orange-deep);
+  --color-gold: var(--gold);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-on-ink: var(--on-ink);
+  --color-on-rose: var(--on-rose);
+  --font-sans: var(--font-source), ui-sans-serif, system-ui, sans-serif;
+  --font-ui: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: Georgia, "Times New Roman", ui-serif, serif;
+  --font-mono: ui-monospace, monospace;
+}
+
+/* Navy "brand band" (header, hero, footer) stays dark in both themes, like msrit.edu. */
+.band {
+  --band-bg: #201e3e;
+  --band-fg: #f8f3ec;
+  --band-muted: #bcbfdc;
+  background: var(--band-bg);
+  color: var(--band-fg);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--text);
+  font-family: var(--font-sans);
+    overflow-x: clip;
+}
+
+::selection {
+  background: var(--rose);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--rose);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+  letter-spacing: -0.01em;
+}
+.font-ui {
+  font-family: var(--font-ui);
+}
+.band-deep { background: #191d3d; color: #f1f1f8; }
+
+.container-x {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 640px) {
+  .container-x { padding-inline: 1.5rem; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* msrit.edu section-title treatment: Georgia caps with a small ornament */
+.section-title { font-family: var(--font-serif); text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* ── Click-to-edit page canvas (librarian and HOD page editor) ─────────────── */
+[data-edit-canvas] .edit-text {
+  cursor: text;
+  border-radius: 3px;
+  outline: 1px dashed transparent;
+  outline-offset: 2px;
+  min-width: 2ch;
+}
+[data-edit-canvas] .edit-text:hover {
+  outline-color: var(--line-strong);
+}
+[data-edit-canvas] .edit-text:focus {
+  outline: 2px solid var(--rose);
+  background: color-mix(in srgb, var(--rose) 8%, transparent);
+}
+[data-edit-canvas] .edit-text[data-empty]::before,
+[data-edit-canvas] .edit-placeholder {
+  content: attr(data-ph);
+  opacity: 0.55;
+  font-style: italic;
+}
+[data-edit-canvas] .edit-text[data-empty] {
+  display: inline-block;
+  min-width: 8ch;
+}
+[data-edit-canvas] .edit-rich:hover {
+  outline: 1px dashed var(--line-strong);
+  outline-offset: 4px;
+}
+[data-edit-canvas] .edit-slot:hover img {
+  filter: brightness(0.9);
+}
+/* sections that scroll or animate stay still while editing */
+[data-edit-canvas] * {
+  scroll-behavior: auto !important;
+}

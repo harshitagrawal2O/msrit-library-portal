@@ -1,0 +1,15 @@
+node_modules
+.next
+.next-*
+.data
+.git
+.vercel
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.playwright-mcp
+backups
+files
+deploy/.env
+deploy/tls

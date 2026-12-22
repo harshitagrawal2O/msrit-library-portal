@@ -1,0 +1,152 @@
+{
+  "_about": "What the live site (www.msritlibrary.org, snapshot in live-snapshot.json) has that the exported content (library-content.json) does not. The importer applies this on top of the export. Edit here, not in the export.",
+  "pages": [
+    {
+      "slug": "about-library-committee",
+      "title": "Library Committee",
+      "section": "about",
+      "summary": "The Library Committee guides the policies and development of the library. It is made up of members of the faculty and administration, with representatives of the students.",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Chairperson and members",
+          "columns": ["Name", "Designation", "Role"],
+          "rows": [
+            ["Dr. Archna", "Registrar (Academic)", "Chairperson"],
+            ["Dr. T.D. Senthilkumar", "Professor, Dept. of ECE", "Member"],
+            ["Mrs. Surekha Ramineni", "Assoc. Prof, Dept. of Architecture", "Member"],
+            ["Sri. Mahadev Kokkari", "Registrar (Admin)", "Member"],
+            ["Dr. P. Dhamodhar", "Assoc. Prof., Dept. of Biotechnology", "Member"],
+            ["Dr. Mohandas K.N.", "Assoc. Prof., Dept. of ME", "Member"],
+            ["Dr. Anita Kanavalli", "Professor, Dept. of ISE", "Member"],
+            ["Dr. Mohana Kumar S", "Assoc. Prof, Dept. of CSE (Cy)", "Member"],
+            ["Dr.S.G.Shivaprasad Yadav", "Assoc. Prof., Dept. of ETE", "Member"]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Student representatives",
+          "columns": ["Name", "USN", "Branch"],
+          "rows": [
+            ["Mr. Athish Shreeram S", "1MS24EC024", "ECE"],
+            ["Mr. Harshit Agrawal", "1MS23CI040", "CSE (AIML)"],
+            ["Mr. Abhinav Singh", "1MS22EE064", "EEE"],
+            ["Ms. Kavana N", "1MS23CS086", "CSE"],
+            ["Mr. Saksham Jain", "1MS23EI074", "EIE"],
+            ["Mr. Chinmay Jindal", "1MS22AD020", "AIDS"],
+            ["Ms. Likitha S Nayak", "1MS23CH031", "CHE"],
+            ["Ms. Khushi H", "1MS23IS055", "ISE"],
+            ["Mrs. Eeramma", "", "5th"],
+            ["Mr. Arihant Jain", "1MS23IM007", "IEM"],
+            ["Mr. Priyanshu Trivedi", "1MS23ET044", "TCE"]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coursepack-basic-science-basic-electrical-engineering-lab",
+      "title": "Basic Electrical Engineering Laboratory",
+      "section": "learning",
+      "parent": "coursepack-basic-science",
+      "summary": "Coursepack for Basic Electrical Engineering Laboratory (course code 21ELE17/27): syllabus and library resources for first-year students.",
+      "blocks": [
+        { "type": "table", "columns": ["Course", "Course code", "Offered in"], "rows": [["Basic Electrical Engineering Laboratory", "21ELE17/27", "I / II Semester"]] },
+        {
+          "type": "links",
+          "heading": "Course resources",
+          "variant": "card",
+          "items": [
+            { "title": "Scheme & syllabus", "href": "https://drive.google.com/file/d/1klUksfDSSKwhq2lzNYBwkwf2NWrFSCVm/view?usp=sharing", "description": "Official scheme and syllabus for Basic Electrical Engineering Laboratory (21ELE17/27).", "tag": "Drive" },
+            { "title": "Search the library catalogue", "href": "http://103.170.244.49/", "description": "Find textbooks and reference books for this course in the Web OPAC.", "tag": "OPAC" },
+            { "title": "Ask a Librarian", "href": "/ask-a-librarian", "description": "Can't find a resource for this subject? Ask the library team." }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coursepadk-basic-science-professional-writing-skills-in-english",
+      "title": "Professional Writing Skills in English",
+      "section": "learning",
+      "parent": "coursepack-basic-science",
+      "summary": "Coursepack for Professional Writing Skills in English (course code 21EGH28): syllabus and library resources for first-year students.",
+      "blocks": [
+        { "type": "table", "columns": ["Course", "Course code", "Offered in"], "rows": [["Professional Writing Skills in English", "21EGH28", "II Semester"]] },
+        {
+          "type": "links",
+          "heading": "Course resources",
+          "variant": "card",
+          "items": [
+            { "title": "Scheme & syllabus", "href": "https://drive.google.com/file/d/1DorjcjToGsUK-grXcFLdlmZqYt5E2yLJ/view?usp=sharing", "description": "Official scheme and syllabus for Professional Writing Skills in English (21EGH28).", "tag": "Drive" },
+            { "title": "Lanquill", "href": "https://lanquill.com/", "description": "Online platform for practising professional writing.", "tag": "Web" },
+            { "title": "Search the library catalogue", "href": "http://103.170.244.49/", "description": "Find textbooks and reference books for this course in the Web OPAC.", "tag": "OPAC" },
+            { "title": "Ask a Librarian", "href": "/ask-a-librarian", "description": "Can't find a resource for this subject? Ask the library team." }
+          ]
+        }
+      ]
+    }
+  ],
+  "urlReplacements": {
+    "https://www.msritlibrary.org/_files/ugd/438beb_1aa1d0039dfd495db27b86ba03ef6e8d.xlsx": "https://www.msritlibrary.org/_files/ugd/438beb_8b5177bcccde416fa17bd2ad1bcee6ef.xlsx?dn=IEEEXplore_Global_ASPP2010%20(5).xlsx",
+    "https://www.msritlibrary.org/_files/ugd/438beb_8162454f62e144d1b6934d3158c52d5e.xlsx": "https://www.msritlibrary.org/_files/ugd/438beb_64562762b36a4bb89ca7ce2190327374.xlsx?dn=Elsevier-VTU_2026-27_Journal_Title_List%20letest.xlsx",
+    "https://www.msritlibrary.org/_files/ugd/438beb_d6ab60f6b4064c54a599d15e316dbac4.xlsx": "https://www.msritlibrary.org/_files/ugd/438beb_48bbf2d41faa4ab08abefcbc03413585.xlsx?dn=Cambridge%20University%20%20267%20eBooks%202026.xlsx",
+    "https://www.msritlibrary.org/_files/ugd/438beb_237eee0b6e25423e8d70bc0241aa9d89.xlsx": "https://www.msritlibrary.org/_files/ugd/438beb_0f37d6c6efec45478d0c852db899b33a.xlsx?dn=Final%20T%26F_Journal%20List-2026-Revised%20on%2009.12.2026.xlsx",
+    "https://www.msritlibrary.org/_files/ugd/438beb_4922647dee4d401392808a763b6c399a.xlsx": "https://www.msritlibrary.org/_files/ugd/438beb_0f37d6c6efec45478d0c852db899b33a.xlsx?dn=Final%20T%26F_Journal%20List-2026-Revised%20on%2009.12.2026.xlsx"
+  },
+  "textReplacements": [
+    { "slug": "e-resources-vtu-consortium", "from": "327 e-journals", "to": "361 e-journals" },
+    { "slug": "research-support", "from": "Taylor & Francis – revised list (5 Oct 2026)", "to": "Taylor & Francis – eligible journals, revised 9 Dec 2026" }
+  ],
+  "removeItems": [
+    { "slug": "research-support", "heading": "Eligible journal lists", "title": "Taylor & Francis – eligible journals 2026" }
+  ],
+  "appendItems": [
+    {
+      "slug": "e-resources-vtu-consortium",
+      "heading": "E-journals: title lists & user guides",
+      "items": [{ "title": "Cambridge University Press: What can I access?", "href": "https://www.msritlibrary.org/_files/ugd/438beb_f28bc00efef74d20bf9fb9281d167087.xlsx?dn=Cambridge%20University%20Press_Journals.xlsx", "tag": "XLSX" }]
+    },
+    {
+      "slug": "e-resources-vtu-consortium",
+      "heading": "E-books: title lists & user guides",
+      "items": [{ "title": "Pearson eLibrary: What can I access?", "href": "https://www.msritlibrary.org/_files/ugd/438beb_eb8275bf0f1f474385c997d073203a0a.xlsx?dn=Pearson.xlsx", "tag": "XLSX" }]
+    },
+    {
+      "slug": "coursepack-basic-science",
+      "heading": "II Semester",
+      "items": [
+        { "title": "Professional Writing Skills in English", "href": "/coursepadk-basic-science-professional-writing-skills-in-english", "tag": "21EGH28" },
+        { "title": "Basic Electrical Engineering Laboratory", "href": "/coursepack-basic-science-basic-electrical-engineering-lab", "tag": "21ELE17/27" }
+      ]
+    }
+  ],
+  "insertBlocks": [
+    {
+      "slug": "research-support",
+      "afterHeading": "Eligible journal lists",
+      "blocks": [
+        {
+          "type": "links",
+          "heading": "Journal suggester / finder",
+          "intro": "Tools from publishers and indexers that match your manuscript to a suitable journal.",
+          "variant": "logo",
+          "items": [
+            { "title": "Clarivate Master Journal List", "href": "https://mjl.clarivate.com/home", "description": "Check whether a journal is indexed in Web of Science." },
+            { "title": "Taylor & Francis Journal Suggester", "href": "https://authorservices.taylorandfrancis.com/publishing-your-research/choosing-a-journal/journal-suggester/", "image": "438beb_75208f8cb15c4d11a8e1104a1283031f" },
+            { "title": "Elsevier Journal Finder", "href": "https://journalfinder.elsevier.com/", "image": "d37d19_bd46ce192fc3461cbcc0b7fed0af3b33" },
+            { "title": "Springer Nature journals", "href": "https://link.springer.com/journals", "image": "438beb_706d0ddf393c4ba48c4176997208bfe5" },
+            { "title": "Emerald journal finder", "href": "https://journalsinsights.com/emerald-publishing-journal-finder", "image": "438beb_e80f0b0d5739454884d8658c16054a36" },
+            { "title": "Researcher.Life journal finder", "href": "https://researcher.life/journal" },
+            { "title": "Wiley Journal Finder", "href": "https://www.wiley.com/journal-finder", "image": "438beb_baf8db88c6b2413689645efc68f36456" },
+            { "title": "MDPI Journal Finder", "href": "https://www.mdpi.com/about/journalfinder", "image": "438beb_623c8735e4314a9f81c884b3d3169371" },
+            { "title": "Skilldux Journal Finder", "href": "https://journalfinder.skilldux.com/", "image": "438beb_f5e2b361094d4532bcb178bd90b1efab" },
+            { "title": "Journal Suggester", "href": "https://journalsuggester.com/", "image": "438beb_ab38a6e01516449bbf178c91526c41ad" },
+            { "title": "ASME journal tool", "href": "https://journaltool.asme.org/", "image": "438beb_1b018c7afcb24bc0b3a265f14b6c0fa6" },
+            { "title": "Hindawi journal finder", "href": "https://askbisht.com/journal-finder/hindawi", "image": "438beb_878d161cef0944b5ad0010abe3bcb83e" },
+            { "title": "World Scientific journal finder", "href": "https://journalsinsights.com/world-scientific-publishing-journal-finder", "image": "438beb_2a729b869c0a4d1ba23c5232b4de7f25" }
+          ]
+        }
+      ]
+    }
+  ],
+  "manifestNote": "Pictures new on the live site are in live-media.json (made by fetch-live-images.ts)."
+}

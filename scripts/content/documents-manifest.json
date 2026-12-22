@@ -1,0 +1,940 @@
+{
+ "generated": "2026-12-22",
+ "documents": [
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_35fd9904e3ea46cbb4aef41250b27382.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_35fd9904e3ea46cbb4aef41250b27382.xlsx?dn=676-MBA-Q1-Q4.xlsx"
+   ],
+   "title": "676-MBA-Q1-Q4",
+   "file": "676-mba-q1-q4-68d05c.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 148192,
+   "sha256": "2ed6b5c1da6ca200459fc2215e7e063d8c59d46c2d46730e5e6e6423454ccda0",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_eaf94cdcb31e4cdabf0ff67aeae10422.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_eaf94cdcb31e4cdabf0ff67aeae10422.pdf"
+   ],
+   "title": "Biology: PUC I year",
+   "file": "biology-puc-i-year-ce5d66.pdf",
+   "mime": "application/pdf",
+   "size": 311954,
+   "sha256": "e4842acb959c330644182fa16b30d7e5501cb60f08c8dc523f1b0da16cf76d33",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_099182b3208640ea8b8220061a192fb3.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_099182b3208640ea8b8220061a192fb3.pdf"
+   ],
+   "title": "Biology: PUC II year",
+   "file": "biology-puc-ii-year-fb649a.pdf",
+   "mime": "application/pdf",
+   "size": 221154,
+   "sha256": "9637e41c00dec31ebe64971c0fccfe49f268a8fdc95d4ac2800e839288f11275",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_83f0defb21f14f29967b8460aa5bb973.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_83f0defb21f14f29967b8460aa5bb973.xlsx?dn=BSP%20Books%20List.xlsx"
+   ],
+   "title": "BSP Books List",
+   "file": "bsp-books-list-9d34ef.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 20532,
+   "sha256": "123c0df68fd93e9f69591886cfb770334d9839861f942619af1282c475cb8d2a",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_48bbf2d41faa4ab08abefcbc03413585.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_48bbf2d41faa4ab08abefcbc03413585.xlsx?dn=Cambridge%20University%20%20267%20eBooks%202026.xlsx"
+   ],
+   "title": "Cambridge University 267 eBooks 2026",
+   "file": "cambridge-university-267-ebooks-2026-033880.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 38389,
+   "sha256": "edb842dcdfeafb7a162f7d91c4e467f92ad76dd08106c483ddebb5f66ffe71b9",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_d6ab60f6b4064c54a599d15e316dbac4.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_d6ab60f6b4064c54a599d15e316dbac4.xlsx?dn=Cambridge%20University%20e-Books.xlsx"
+   ],
+   "title": "Cambridge University e-Books",
+   "file": "cambridge-university-e-books-286c23.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 14410,
+   "sha256": "97d9da644a070847bb87d64b77dbc4010e1495bdc2bc321daad3d96b824e7bd4",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_f28bc00efef74d20bf9fb9281d167087.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_f28bc00efef74d20bf9fb9281d167087.xlsx?dn=Cambridge%20University%20Press_Journals.xlsx"
+   ],
+   "title": "Cambridge University Press Journals",
+   "file": "cambridge-university-press-journals-5b5dd6.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 96811,
+   "sha256": "e7a18b68a3ef05e5cc11ffb63bbce597003ba76761b6162d93db92311a59f597",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_2a24db264e3345328cc2ca8fc265538e.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_2a24db264e3345328cc2ca8fc265538e.xlsx?dn=CBS%20e-Books.xlsx"
+   ],
+   "title": "CBS e-Books",
+   "file": "cbs-e-books-e7265e.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 32910,
+   "sha256": "4a3d145776bbbf7f381466c88c8921f3635d6ec6fcddcf0135daf20c231e1d88",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_e3c54fedacf2444b9e99ff267ff0b3da.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_e3c54fedacf2444b9e99ff267ff0b3da.xlsx?dn=Cengage%20E-Books.xlsx"
+   ],
+   "title": "Cengage E-Books",
+   "file": "cengage-e-books-88a6fd.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 19761,
+   "sha256": "ddd76b834d221a002af06806f2e4e4d77fa333b133bf765a1af03fd251bbc97b",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_432f33f523f8465b97b91c15af76c75d.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_432f33f523f8465b97b91c15af76c75d.pdf"
+   ],
+   "title": "Chemistry: PUC I year",
+   "file": "chemistry-puc-i-year-6ef431.pdf",
+   "mime": "application/pdf",
+   "size": 389513,
+   "sha256": "e00602a22d9dc5f623540c917a7f3d25c07136731d685718b001c5da65a823f6",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_3b56457f44ea411bb8fe9faab6b67b2a.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_3b56457f44ea411bb8fe9faab6b67b2a.pdf"
+   ],
+   "title": "Chemistry: PUC II year",
+   "file": "chemistry-puc-ii-year-18c405.pdf",
+   "mime": "application/pdf",
+   "size": 463625,
+   "sha256": "121577690ca8e0333b86b508c9342e808c57a34c67e09f06ae2148efcbd378a6",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_43cc16b381844664a7cbfa42232ff0a6.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_43cc16b381844664a7cbfa42232ff0a6.xlsx?dn=Computer%20Science%20Q1-Q4.xlsx"
+   ],
+   "title": "Computer Science Q1-Q4",
+   "file": "computer-science-q1-q4-48a280.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 224717,
+   "sha256": "4bb48f4ab124c927fb48a7e2df475e0f32dbd27aa959315c7c749015bf506d30",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_83662fa284b04a1bbb6ddeb5ec998201.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_83662fa284b04a1bbb6ddeb5ec998201.xlsx?dn=Ebooks%20List%20Edsol%20Informatics-%20VTU-2025.xlsx"
+   ],
+   "title": "Ebooks List Edsol Informatics- VTU-2025",
+   "file": "ebooks-list-edsol-informatics-vtu-2025-f8dca6.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 13148,
+   "sha256": "79ffea9ec9207f2c6c24061fb1530931119def24b26f6643674336d4d0b37614",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_d65d53f029554d20a3e1b2c56f63a47d.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_d65d53f029554d20a3e1b2c56f63a47d.xlsx?dn=ECE%20Q1-Q4.xlsx"
+   ],
+   "title": "ECE Q1-Q4",
+   "file": "ece-q1-q4-81806b.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 257371,
+   "sha256": "096c90c48bf165cf98aec5529edf95a6af10899278d0e88e91663465a75f70b5",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_c70655febdb346a1bb25a570b3d33a3a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_c70655febdb346a1bb25a570b3d33a3a.xlsx?dn=Elsevier%20e-Book%20List%202024.xlsx"
+   ],
+   "title": "Elsevier e-Book List 2024",
+   "file": "elsevier-e-book-list-2024-4ceb10.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 48094,
+   "sha256": "05a15b8adea0bfa492876dfd0ac035fc451068b252d5905ddad8c658b7a99ae8",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_8162454f62e144d1b6934d3158c52d5e.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_8162454f62e144d1b6934d3158c52d5e.xlsx?dn=Elsevier%20science%20Direct%20%20405%20e-Jouranals%202025-26.xlsx"
+   ],
+   "title": "Elsevier science Direct 405 e-Jouranals 2025-26",
+   "file": "elsevier-science-direct-405-e-jouranals-2025-26-6a54ff.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 30410,
+   "sha256": "0b1246be7a111fdfbd51eeaa7aac274b653e514be3154f633b53d94deb6f5c92",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_1089df8bce53484aa792504c24955e61.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_1089df8bce53484aa792504c24955e61.pdf"
+   ],
+   "title": "Elsevier ScienceDirect: User guide",
+   "file": "elsevier-sciencedirect-user-guide-03a97a.pdf",
+   "mime": "application/pdf",
+   "size": 7201673,
+   "sha256": "cb40de0a539783a7e77f65c7e5a18a66c94e51bf6ef9518a250f33feb23281a1",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_64562762b36a4bb89ca7ce2190327374.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_64562762b36a4bb89ca7ce2190327374.xlsx?dn=Elsevier-VTU_2026-27_Journal_Title_List%20letest.xlsx"
+   ],
+   "title": "Elsevier-VTU 2026-27 Journal Title List letest",
+   "file": "elsevier-vtu-2026-27-journal-title-list-letest-69b3d6.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 51731,
+   "sha256": "c9e0032f43f44239f288e133d9d01349912c2bf27a16d04a78aa2156dc8372cd",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_ede8c465d0264a5698fada0c12c556d0.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_ede8c465d0264a5698fada0c12c556d0.xlsx?dn=Emerald%20213%20e-Journals%20-2025-26.xlsx"
+   ],
+   "title": "Emerald 213 e-Journals -2025-26",
+   "file": "emerald-213-e-journals-2025-26-841354.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 113400,
+   "sha256": "4d61c7879122d21173d993fd4d45f45ab3a1f89ba7066523b62b4817dccb0c5d",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_3bab803aae0145018da21bd504a09b08.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_3bab803aae0145018da21bd504a09b08.pdf"
+   ],
+   "title": "Emerald: User guide",
+   "file": "emerald-user-guide-a2a3ee.pdf",
+   "mime": "application/pdf",
+   "size": 2501566,
+   "sha256": "19704c261391a8b3f058a592465d4c462e5fcf956d227fe075c62f69d442dcb4",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_b0e866508f3843eaa5b3cc3784bf2807.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_b0e866508f3843eaa5b3cc3784bf2807.xlsx?dn=Engineering%20-%20Q1-Q4.xlsx"
+   ],
+   "title": "Engineering - Q1-Q4",
+   "file": "engineering-q1-q4-30610a.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 352823,
+   "sha256": "a367c89a2a8439eedc8a879c51e9bf4bdb6298eef8a3e5e939db2202945c997e",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_daae0a4e93e54898b5daf3b2e8efca83.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_daae0a4e93e54898b5daf3b2e8efca83.xlsx?dn=Final%20IEEE_Journal%20List-2026-website-New.xlsx"
+   ],
+   "title": "Final IEEE Journal List-2026-website-New",
+   "file": "final-ieee-journal-list-2026-website-new-b8a1d1.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 19217,
+   "sha256": "177677c358457fb373bbd43a2b0e21759bd51101030c91e5e302dc5d17f47b26",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_c15217099fc048129bd6edb5e2f7e3a6.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_c15217099fc048129bd6edb5e2f7e3a6.xlsx?dn=Final%20SN_Journals%20list-2026-website_updated.xlsx"
+   ],
+   "title": "Final SN Journals list-2026-website updated",
+   "file": "final-sn-journals-list-2026-website-updated-c7f19f.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 14872,
+   "sha256": "d609cac00bdb37cfe8495103662667b8d77b388f550dac076e52c22bd0233278",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_4922647dee4d401392808a763b6c399a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_4922647dee4d401392808a763b6c399a.xlsx?dn=Final%20T%26F_Journal%20List-2026-Revised%20on%2005.10.2026.xlsx"
+   ],
+   "title": "Final T&F Journal List-2026-Revised on 05.10.2026",
+   "file": "final-t-f-journal-list-2026-revised-on-05-10-2026-61cf43.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 20094,
+   "sha256": "0c49d2f305789f7d95ef6ac5d62c40dacc666f98d10374491f7d813282811514",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_0f37d6c6efec45478d0c852db899b33a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_0f37d6c6efec45478d0c852db899b33a.xlsx?dn=Final%20T%26F_Journal%20List-2026-Revised%20on%2009.12.2026.xlsx"
+   ],
+   "title": "Final T&F Journal List-2026-Revised on 09.12.2026",
+   "file": "final-t-f-journal-list-2026-revised-on-09-12-2026-c7fdc0.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 20603,
+   "sha256": "3246b75e43703cc5bde769bf2c2e6cc9f6d3fba2c7d901b94b5be59ab0715ec7",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_237eee0b6e25423e8d70bc0241aa9d89.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_237eee0b6e25423e8d70bc0241aa9d89.xlsx?dn=Final%20T%26F_Journal%20List-2026-website(1).xlsx"
+   ],
+   "title": "Final T&F Journal List-2026-website(1)",
+   "file": "final-t-f-journal-list-2026-website-1-79f7b5.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 21950,
+   "sha256": "ece0875509cbd93ad7e1267156c12f165f237a2839a1a751f32a46e18aab1520",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_f0d35ee1e1b0472e8438b778b5df0bd6.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_f0d35ee1e1b0472e8438b778b5df0bd6.pdf"
+   ],
+   "title": "Gatetutor: What can I access?",
+   "file": "gatetutor-what-can-i-access-35cf7e.pdf",
+   "mime": "application/pdf",
+   "size": 325961,
+   "sha256": "8b54a27fb1448d6cf0f4a458d96f6bf4fe20de8bfe4ae6aa394f9d322511bac2",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_792f7fe06dc6473c98349c6ac6f0132a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_792f7fe06dc6473c98349c6ac6f0132a.xlsx?dn=ICE%20Current%2029%20e-journals%20list%202025-26.xlsx",
+    "https://www.msritlibrary.org/_files/ugd/438beb_792f7fe06dc6473c98349c6ac6f0132a.xlsx?dn=ICE%20Current%2029%20e-journals%20list%202026-27.xlsx"
+   ],
+   "title": "ICE Current 29 e-journals list 2025-26",
+   "file": "ice-current-29-e-journals-list-2025-26-85776e.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 12462,
+   "sha256": "b1a2fe8caf3161d3c44836b003addba8703f7970b96c842b46844168451706e7",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_ae8725cda084480f98b475a43cfe95a5.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_ae8725cda084480f98b475a43cfe95a5.pdf"
+   ],
+   "title": "IEEE – ASPP & POP All: User guide",
+   "file": "ieee-aspp-pop-all-user-guide-306346.pdf",
+   "mime": "application/pdf",
+   "size": 1021610,
+   "sha256": "3aec7648aa5aebf3b6e4c0b8dce346e11604b0cb3c54aedcefc888819a6e66fd",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_1aa1d0039dfd495db27b86ba03ef6e8d.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_1aa1d0039dfd495db27b86ba03ef6e8d.xlsx?dn=IEEEXplore_Global_ASPP%2BPOPALL%20Backfile%202010-2025-26.xlsx"
+   ],
+   "title": "IEEEXplore Global ASPP+POPALL Backfile 2010-2025-26",
+   "file": "ieeexplore-global-aspp-popall-backfile-2010-2025-26-02319c.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 3437661,
+   "sha256": "4aa5beb4b846317c6bb89da813b7abfd011bc8ca0a636ebb64b52c759dad2074",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_8b5177bcccde416fa17bd2ad1bcee6ef.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_8b5177bcccde416fa17bd2ad1bcee6ef.xlsx?dn=IEEEXplore_Global_ASPP2010%20(5).xlsx"
+   ],
+   "title": "IEEEXplore Global ASPP2010 (5)",
+   "file": "ieeexplore-global-aspp2010-5-a54400.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 3740167,
+   "sha256": "d4fad351a75c52fc256f354f49d39027be6f954c4b838d616ad10dbc9e8c91a0",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_80c8f0ea9746463181f08c62507c49bd.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_80c8f0ea9746463181f08c62507c49bd.pdf"
+   ],
+   "title": "Information Bulletin-1",
+   "file": "information-bulletin-1-fa1ac2.pdf",
+   "mime": "application/pdf",
+   "size": 733598,
+   "sha256": "580f3e540fef1d278010218f9184aa0e7ce6422ec76413e254180428fa52c6de",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_531f6e98c2364106b5cc777a83df7aaf.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_531f6e98c2364106b5cc777a83df7aaf.pdf"
+   ],
+   "title": "Mathematics: PUC I year",
+   "file": "mathematics-puc-i-year-4accdc.pdf",
+   "mime": "application/pdf",
+   "size": 241935,
+   "sha256": "dde2cc159585b14dbc5f6a7bd6be7a2271eef3204d2bd071acd512d3f498e6cb",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_d84991371cf24d97b5ce0455f48a7f79.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_d84991371cf24d97b5ce0455f48a7f79.pdf"
+   ],
+   "title": "Mathematics: PUC II year",
+   "file": "mathematics-puc-ii-year-9cbe6f.pdf",
+   "mime": "application/pdf",
+   "size": 221587,
+   "sha256": "ba61ebc37c55bb43a4cd49f7d9fe71db1182848c06cff64c087b5ee60ff7d7c6",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_75ab5458c1044dcba4292711b6deed6c.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_75ab5458c1044dcba4292711b6deed6c.xlsx?dn=My%20List_IEEEXplore_Global_ASPP-POPALL.xlsx"
+   ],
+   "title": "My List IEEEXplore Global ASPP-POPALL",
+   "file": "",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 0,
+   "sha256": "",
+   "status": "dead",
+   "httpStatus": 404,
+   "pages": [
+    "e-resources-msrit-subscribed"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_9ca69699b3194ab59339a0de0de5e82c.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_9ca69699b3194ab59339a0de0de5e82c.xlsx?dn=NEW%20AGE%20List%20of%20450%2B220%20e-books%20with%20URL%20VTU%20Consortium.xlsx"
+   ],
+   "title": "NEW AGE List of 450+220 e-books with URL VTU Consortium",
+   "file": "new-age-list-of-450-220-e-books-with-url-vtu-consortium-ef4fa5.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 84568,
+   "sha256": "a04bb36c0faba5289b7efc1c481887e84c1c1ca4f95d67b968a67eef577408e7",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_bbe1da068d2a4ea68d5212ff07d9302c.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_bbe1da068d2a4ea68d5212ff07d9302c.pdf"
+   ],
+   "title": "New arrivals list",
+   "file": "new-arrivals-list-6fa0da.pdf",
+   "mime": "application/pdf",
+   "size": 2819786,
+   "sha256": "4515badb7b732c44789856371696441b9ec94085586061fc20763aeceebb3b2d",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "home",
+    "new-arrivals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_ed8f41195e7b4b4eb21a7a7afda424e1.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_ed8f41195e7b4b4eb21a7a7afda424e1.pdf"
+   ],
+   "title": "New: 100% APC waiver with Taylor & Francis, Springer Nature and IEEE",
+   "file": "new-100-apc-waiver-with-taylor-francis-springer-nature-and-ieee-ea2c2e.pdf",
+   "mime": "application/pdf",
+   "size": 2894117,
+   "sha256": "d82c65fa345fd207deb41a19ad45a0e77cd428eb4cb883b1c20cc9b37857f6ec",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_7808e276cf3546f181c1c5a3e20b8bb7.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_7808e276cf3546f181c1c5a3e20b8bb7.xlsx?dn=O",
+    "https://www.msritlibrary.org/_files/ugd/438beb_7808e276cf3546f181c1c5a3e20b8bb7.xlsx?dn=O'Reilly_OHE%20with%20Custom%20Subjects.xlsx"
+   ],
+   "title": "O'Reilly OHE with Custom Subjects",
+   "file": "o-reilly-ohe-with-custom-subjects-b848c2.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 9340322,
+   "sha256": "34fbd8c6d6c917c3709e77100367988d204a1cfd0cee5864a81f6eff5f01367b",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_79d2e11a610a4fe585a080bfa0ea088a.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_79d2e11a610a4fe585a080bfa0ea088a.pdf"
+   ],
+   "title": "O'Reilly: User orientation",
+   "file": "o-reilly-user-orientation-ef46d3.pdf",
+   "mime": "application/pdf",
+   "size": 600961,
+   "sha256": "849e94e584c54fda9153c8afefc9e17872e652494f7272d78adc6723e62a8364",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_306802d0205f4c9ebd39c0233e158e43.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_306802d0205f4c9ebd39c0233e158e43.xlsx?dn=Pack%202300%20e-Books%20for%20the%20year%202025-26.xlsx"
+   ],
+   "title": "Pack 2300 e-Books for the year 2025-26",
+   "file": "pack-2300-e-books-for-the-year-2025-26-e723c0.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 368775,
+   "sha256": "48f4298b72afc281965aa55389ea101b789e3aa9cf6b442369a6d53332b59080",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_695ef1d399304c76802d1b1592e7ca33.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_695ef1d399304c76802d1b1592e7ca33.xlsx?dn=PAT%20VTU_Edutainer_14%20e-Courses%202025-26.xlsx"
+   ],
+   "title": "PAT VTU Edutainer 14 e-Courses 2025-26",
+   "file": "pat-vtu-edutainer-14-e-courses-2025-26-d5d2ba.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 9440,
+   "sha256": "a6302f114d0478345eb7ca55f900e9d4013a4e0f2e4aa45f37bbbe52b8125653",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_eb8275bf0f1f474385c997d073203a0a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_eb8275bf0f1f474385c997d073203a0a.xlsx?dn=Pearson.xlsx"
+   ],
+   "title": "Pearson",
+   "file": "pearson-89eacc.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 72538,
+   "sha256": "feb91a36006d2d6ca1cf56c9df3af59a2f12646a0ec164f67bac20343cee44f1",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_e92d689003eb4a4bbbe88bec022e87f6.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_e92d689003eb4a4bbbe88bec022e87f6.pdf"
+   ],
+   "title": "Physics: PUC I year",
+   "file": "physics-puc-i-year-73f63e.pdf",
+   "mime": "application/pdf",
+   "size": 476014,
+   "sha256": "c9c5a8d4e1a362480f8dee9608ac2096b3f217618796ed283ed88569e7512c13",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_a3eb8bf9b59d44f19ac08fcfcb2ffa25.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_a3eb8bf9b59d44f19ac08fcfcb2ffa25.pdf"
+   ],
+   "title": "Physics: PUC II year",
+   "file": "physics-puc-ii-year-6afa6c.pdf",
+   "mime": "application/pdf",
+   "size": 422708,
+   "sha256": "07369aac07a6f18355a23b876e94aa63b283ce20d75ee6b9e0d2e9db65053456",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-syllabus"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_3948eff1a83c41d180a8c66ceded4bf2.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_3948eff1a83c41d180a8c66ceded4bf2.pdf"
+   ],
+   "title": "PocketLib App",
+   "file": "pocketlib-app-82fa2e.pdf",
+   "mime": "application/pdf",
+   "size": 170445,
+   "sha256": "4903686f2c11c22dc571a557ab882855b2c50ca6d69c7cda61f51b17291fe254",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "home"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_2633257fc35c46f89b8741960647d759.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_2633257fc35c46f89b8741960647d759.pdf"
+   ],
+   "title": "Print journals list",
+   "file": "print-journals-list-4929ef.pdf",
+   "mime": "application/pdf",
+   "size": 125499,
+   "sha256": "0d7d8c71a5c90df707d4a6abc976b81edb7de9bd2fa6d7f51f350ca536e263d5",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "copy-of-khan-academy",
+    "coursepack-basic-science-basic-electrical-engineering",
+    "coursepack-basic-science-calculus-and-differential-equations",
+    "coursepack-basic-science-communicative-english",
+    "coursepack-basic-science-computer-aided-engg-drawing",
+    "coursepack-basic-science-computer-programming-laboratory",
+    "coursepack-basic-science-design-thinking",
+    "coursepack-basic-science-electronics-and-communication-engineering",
+    "coursepack-basic-science-elements-of-mechanical-engineering",
+    "coursepack-basic-science-elements-ofcivil-engg-and-mechanics",
+    "coursepack-basic-science-engineering-chemistry",
+    "coursepack-basic-science-engineering-chemistry-laboratory",
+    "coursepack-basic-science-engineering-physics",
+    "coursepack-basic-science-engineering-physics-laboratory",
+    "coursepack-basic-science-problem-solving-through-programming",
+    "coursepack-basic-science-scientific-foundations-of-health",
+    "home",
+    "multivariate-calulus-differential-equations",
+    "new-arrivals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/archives/438beb_59ef21a526204e3d8610161581f9dc84.zip",
+   "urls": [
+    "https://www.msritlibrary.org/_files/archives/438beb_59ef21a526204e3d8610161581f9dc84.zip?dn=Proquest.zip"
+   ],
+   "title": "Proquest",
+   "file": "proquest-621fe0.zip",
+   "mime": "application/zip",
+   "size": 6522961,
+   "sha256": "4408c54439d135ee90504d6a869841b8322d0a0be17b8923956f7bbd5cdb0329",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/d37d19_1e33daa53368410182eec8d619d6dd12.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/d37d19_1e33daa53368410182eec8d619d6dd12.pdf"
+   ],
+   "title": "Required documents to fill in the application form",
+   "file": "required-documents-to-fill-in-the-application-form-e50876.pdf",
+   "mime": "application/pdf",
+   "size": 314661,
+   "sha256": "5e9ff6fb9041e61b8458ad81c298182468688271de3308632b92c20c9b074aa5",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "kcet-road-map-to-kcet"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_6c23772356564b4c947f0487a1be4f6a.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_6c23772356564b4c947f0487a1be4f6a.xlsx?dn=Scopus%20Eng-Jrls-2025%20(Final).xlsx"
+   ],
+   "title": "Scopus Eng-Jrls-2025 (Final)",
+   "file": "scopus-eng-jrls-2025-final-27650a.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 833714,
+   "sha256": "a7b13be59bfaa8eb62e72d019dd086bad6d85885133fbfc0cbdab9244cdfd91a",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support",
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_9f977ff9cfdf49bd8c8b917433f77c2f.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_9f977ff9cfdf49bd8c8b917433f77c2f.xlsx?dn=Scopus-BS-2025.xlsx"
+   ],
+   "title": "Scopus-BS-2025",
+   "file": "scopus-bs-2025-41a4b9.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 348114,
+   "sha256": "5ac18cfd391b3c1d7c3e6d234b9b477e5ebce594f912ce4c814027d9c783d097",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "scopus-indexed-journals"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_0857e402284e4a58a95fef22677f1dd4.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_0857e402284e4a58a95fef22677f1dd4.xlsx?dn=Springer%20Nature%20eBook%20title%20list%20with%20URL%202005-2013%20CY.xlsx"
+   ],
+   "title": "Springer Nature eBook title list with URL 2005-2013 CY",
+   "file": "springer-nature-ebook-title-list-with-url-2005-2013-cy-ef6611.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 1119336,
+   "sha256": "ff89a11c7aad7385d77b0682cce739ddd16ae34566f95eeaf8e50033524873ec",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-msrit-subscribed"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_ee1a31d780fa495b938bf509218f2544.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_ee1a31d780fa495b938bf509218f2544.xlsx?dn=Springer%20Nature%20eBook%20title%20list%20with%20URL%202005-2013%20CY.xlsx"
+   ],
+   "title": "Springer Nature eBook title list with URL 2005-2013 CY (XLSX)",
+   "file": "springer-nature-ebook-title-list-with-url-2005-2013-cy-xlsx-685519.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 1119336,
+   "sha256": "ff89a11c7aad7385d77b0682cce739ddd16ae34566f95eeaf8e50033524873ec",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_f5caff9dd07142409ec5c6aa860c4d65.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_f5caff9dd07142409ec5c6aa860c4d65.xlsx?dn=Taylor%20%26%20Francis%20eBooks%20-%206368%20(1).xlsx"
+   ],
+   "title": "Taylor & Francis eBooks - 6368 (1)",
+   "file": "taylor-francis-ebooks-6368-1-f8bf08.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 543963,
+   "sha256": "87cf116534c241281eb6ce36495fa97e37fb8d87f8eeebb345e6d4d56e62c9a1",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_7b449e2a2c7b429280efb42b9f06bdc5.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_7b449e2a2c7b429280efb42b9f06bdc5.pdf"
+   ],
+   "title": "Taylor & Francis: User guide",
+   "file": "taylor-francis-user-guide-9de77f.pdf",
+   "mime": "application/pdf",
+   "size": 1990434,
+   "sha256": "a2f2e22bb9fd88fd2824d53513d540070e8b27c30e6137dff95c7bf18fd56383",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_26e186daf09147b7b126acfd11563dfc.pdf",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_26e186daf09147b7b126acfd11563dfc.pdf"
+   ],
+   "title": "Taylor & Francis: What can I access?",
+   "file": "taylor-francis-what-can-i-access-5c4a41.pdf",
+   "mime": "application/pdf",
+   "size": 355743,
+   "sha256": "1e1e8fb9fc592a9e29bc6c15083f051c6e1ecc8f61b8d1732caf043d840bf9da",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "e-resources-vtu-consortium"
+   ]
+  },
+  {
+   "key": "https://www.msritlibrary.org/_files/ugd/438beb_0c304c1f0c084ed9bac19e5354870746.xlsx",
+   "urls": [
+    "https://www.msritlibrary.org/_files/ugd/438beb_0c304c1f0c084ed9bac19e5354870746.xlsx?dn=WOS%20Engg-Jrls-%202025(Final).xlsx"
+   ],
+   "title": "WOS Engg-Jrls- 2025(Final)",
+   "file": "wos-engg-jrls-2025-final-476d87.xlsx",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "size": 358547,
+   "sha256": "fcd17461843952cc235af86c21a17b0703d749591043e796221ee71f3714d3da",
+   "status": "ok",
+   "httpStatus": 200,
+   "pages": [
+    "research-support",
+    "scopus-indexed-journals"
+   ]
+  }
+ ]
+}
