@@ -16,7 +16,7 @@ const fmtDate = (iso: string) => new Intl.DateTimeFormat("en-IN", { day: "numeri
 function PersonCard({ p, size }: { p: Person; size: "lead" | "small" }) {
   return (
     <figure className={`ml-person ml-person-${size}`}>
-      <img src={p.photo} alt={`Portrait of ${p.name}`} width={150} height={200} loading="lazy" />
+      <img src={p.photo} alt={`Portrait of ${p.name}`} width={160} height={200} loading="lazy" />
       <figcaption>
         <strong>{p.name}</strong>
         <span className="ml-person-role">{p.role}</span>

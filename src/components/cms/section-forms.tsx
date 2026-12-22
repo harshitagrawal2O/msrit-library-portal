@@ -107,6 +107,7 @@ function GalleryForm({ data, set, media, onMedia }: FormProps<"gallery">) {
     <>
       <TextField label="Heading" value={data.heading} onChange={(v) => set({ heading: v })} maxLength={160} />
       <SelectField label="Pictures per row" value={data.columns} onChange={(v) => set({ columns: v })} options={[{ value: "2", label: "2" }, { value: "3", label: "3" }, { value: "4", label: "4" }]} />
+      <SelectField label="Picture shape" value={data.shape} onChange={(v) => set({ shape: v })} options={[{ value: "landscape", label: "Wide (4:3)" }, { value: "portrait", label: "Portrait (4:5), for people" }]} />
       <ol className="space-y-2">
         {data.images.map((img, i) => {
           const m = media[img.mediaId];

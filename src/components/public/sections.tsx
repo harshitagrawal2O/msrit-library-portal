@@ -253,6 +253,7 @@ const galleryCols = {
   "4": "grid-cols-2 @2xl:grid-cols-3 @4xl:grid-cols-4",
 } as const;
 function GallerySection({ d, ctx, ed }: { d: SectionData["gallery"]; ctx: RenderCtx; ed?: Ed }) {
+  const ratio = d.shape === "portrait" ? "aspect-[4/5]" : "aspect-[4/3]";
   const items = d.images.map((i, idx) => ({ i, idx, m: imgOf(ctx, i.mediaId) })).filter((x) => x.m);
   if (!items.length && !ed) return null;
   return (
@@ -265,7 +266,7 @@ function GallerySection({ d, ctx, ed }: { d: SectionData["gallery"]; ctx: Render
               <ItemWrap ed={ed} p="images" index={idx} count={d.images.length}>
                 <figure>
                   <MediaSlot ed={ed} p={`images.${idx}.mediaId`} type="image" label="Change picture">
-                    <Img m={m!} alt={i.alt || m!.alt} className="aspect-[4/3] h-auto w-full rounded-[6px] border border-line object-cover" />
+                    <Img m={m!} alt={i.alt || m!.alt} className={clsx(ratio, "h-auto w-full rounded-[6px] border border-line object-cover object-top")} />
                   </MediaSlot>
                   <Tx ed={ed} p={`images.${idx}.caption`} v={i.caption ?? ""} as="figcaption" ph="Caption" className="mt-1.5 block text-sm text-muted" />
                 </figure>
@@ -273,7 +274,7 @@ function GallerySection({ d, ctx, ed }: { d: SectionData["gallery"]; ctx: Render
             ) : (
               <figure>
                 <a href={mediaUrl(m!.id)} target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-[6px] border border-line">
-                  <Img m={m!} alt={i.alt || m!.alt} className="aspect-[4/3] h-auto w-full object-cover" />
+                  <Img m={m!} alt={i.alt || m!.alt} className={clsx(ratio, "h-auto w-full object-cover object-top")} />
                   <span className="sr-only">Open the full size picture in a new tab</span>
                 </a>
                 {i.caption && <figcaption className="mt-1.5 text-sm text-muted">{i.caption}</figcaption>}

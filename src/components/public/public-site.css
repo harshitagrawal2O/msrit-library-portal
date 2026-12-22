@@ -326,7 +326,7 @@ a.ml-news-card:hover h3 { color: var(--plum); text-decoration: underline; }
 .ml-leads { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 20px; }
 @media (min-width: 960px) { .ml-leads { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
 .ml-person { display: flex; gap: 16px; align-items: flex-start; }
-.ml-person img { flex: none; width: 120px; height: 160px; object-fit: cover; object-position: center top; background: var(--paper-t); border-radius: 2px; }
+.ml-person img { flex: none; width: 128px; height: 160px; object-fit: cover; object-position: center top; background: var(--paper-t); border-radius: 2px; }
 .ml-person figcaption { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .ml-person strong { font-family: var(--display); font-size: 21px; line-height: 1.2; color: var(--navy); }
 .ml-person-role { font-family: var(--ui); font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--plum); }
@@ -336,11 +336,11 @@ a.ml-news-card:hover h3 { color: var(--plum); text-decoration: underline; }
 .ml-person-lead strong { font-size: 22px; }
 .ml-team { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .ml-team .ml-person { flex-direction: column; gap: 14px; padding: 12px; border: 1px solid var(--line-t); height: 100%; }
-.ml-team .ml-person img { width: 100%; max-width: 200px; height: auto; aspect-ratio: 3 / 4; }
+.ml-team .ml-person img { width: 100%; max-width: 200px; height: auto; aspect-ratio: 4 / 5; }
 .ml-team .ml-person strong { font-size: 17px; }
 @media (min-width: 640px) {
   .ml-person { gap: 20px; }
-  .ml-person img { width: 150px; height: 200px; }
+  .ml-person img { width: 160px; height: 200px; }
   .ml-person-lead { padding: 24px; }
   .ml-person-lead strong { font-size: 26px; }
   .ml-team { gap: 20px; }

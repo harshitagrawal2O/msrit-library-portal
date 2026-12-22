@@ -128,5 +128,27 @@
       "height": 1200
     }
   },
-  "map": {}
+  "map": {
+    "Prof. P. V. Konnur | Advisor, LIS": "team-kvs03694",
+    "Dr. K. R. Mulla | Chief Librarian": "team-kvs03699",
+    "Dr. A. G. Kotreshappa | Deputy Librarian": "team-kvs03701",
+    "Dr. B. Vinod Kumar | Deputy Librarian": "team-kvs03709",
+    "Mr. Bhaskara Reddy M | Assistant Librarian": "team-kvs03713",
+    "Mr. Rajanna S N | Attender": "team-kvs03717",
+    "Mr. Venkatesh K | Assistant Librarian": "team-kvs03721",
+    "Mrs. Yashodamma A | Library Assistant": "team-kvs03726",
+    "Mrs. Bhagyalakshmi K | Library Assistant": "team-kvs03731",
+    "Mr. Yogesha M | Attender cum Binder": "team-kvs03735",
+    "Mrs. Gayathri K | Library Assistant": "team-kvs03739",
+    "Mr. Chandra B T | Library Assistant": "team-kvs03743",
+    "Mr. Shankar Kumar M S | Library Assistant": "team-kvs03747",
+    "Mr. Manjunatha | Library Assistant": "team-kvs03752",
+    "Mr. Karthik Y R | SDA": "team-kvs03756",
+    "Mr. Mohan S | Library Assistant": "team-kvs03761",
+    "Mrs. S Geetha | Attender": "team-kvs03765",
+    "Mrs. Eeramma | Attender": "team-kvs03768",
+    "Mrs. Asha | Attender": "team-kvs03774",
+    "Mr. Harish V | Attender": "team-kvs03777",
+    "Mr. Harish M | Attender": "team-kvs04190"
+  }
 }

@@ -89,6 +89,8 @@ const gallery = z.object({
   ...anchor,
   heading: short(160).default(""),
   columns: z.enum(["2", "3", "4"]).default("3"),
+  /** "portrait" shows each picture 4:5 without cutting off heads (people photos); "landscape" is 4:3. */
+  shape: z.enum(["landscape", "portrait"]).default("landscape"),
   images: z.array(galleryImage).max(24).default([]),
 });
 

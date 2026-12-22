@@ -97,13 +97,13 @@ export const resources = [
 ];
 
 export type Person = { name: string; role: string; qualifications?: string; photo: string };
-export const chiefLibrarian: Person = { name: "Dr. K. R. Mulla", role: "Chief Librarian", photo: img("438beb_e10a597a7e554340b59b43fb73b0f33f") };
-export const advisor: Person = { name: "Prof. P. V. Konnur", role: "Advisor, LIS", photo: img("438beb_cd5946a58d7d4746bf0393f0fd0cc1ae") };
+export const chiefLibrarian: Person = { name: "Dr. K. R. Mulla", role: "Chief Librarian", photo: img("team-kvs03699") };
+export const advisor: Person = { name: "Prof. P. V. Konnur", role: "Advisor, LIS", photo: img("team-kvs03694") };
 export const team: Person[] = [
-  { name: "Dr. A. G. Kotreshappa", qualifications: "M.L.I.Sc., M.Phil., Ph.D.", role: "Deputy Librarian", photo: img("d37d19_a36634ad4c46443382da62aed23ac152") },
-  { name: "Dr. B. Vinod Kumar", qualifications: "M.L.I.Sc., M.Phil., Ph.D.", role: "Deputy Librarian", photo: img("d37d19_e56fb05fe0be46d393b8a4ac9eb4e394") },
-  { name: "Mr. Bhaskara Reddy M", qualifications: "M.L.I.Sc., M.Phil., K-SET", role: "Assistant Librarian", photo: img("438beb_a31957c04f0b49b5acbc31d8bbebb4b0") },
-  { name: "Mr. Venkatesh K", qualifications: "M.L.I.Sc.", role: "Assistant Librarian", photo: img("d37d19_87553709f22c446eafaab579542ca15f") },
+  { name: "Dr. A. G. Kotreshappa", qualifications: "M.L.I.Sc., M.Phil., Ph.D.", role: "Deputy Librarian", photo: img("team-kvs03701") },
+  { name: "Dr. B. Vinod Kumar", qualifications: "M.L.I.Sc., M.Phil., Ph.D.", role: "Deputy Librarian", photo: img("team-kvs03709") },
+  { name: "Mr. Bhaskara Reddy M", qualifications: "M.L.I.Sc., M.Phil., K-SET", role: "Assistant Librarian", photo: img("team-kvs03713") },
+  { name: "Mr. Venkatesh K", qualifications: "M.L.I.Sc.", role: "Assistant Librarian", photo: img("team-kvs03721") },
 ];
 
 export const testimonial = {

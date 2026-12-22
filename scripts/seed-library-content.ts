@@ -653,7 +653,7 @@ export default async function main() {
         const caption = [x.name, [x.role, x.org].filter(Boolean).join(", ") + (x.qualifications ? `. ${x.qualifications}` : "")].join(", ");
         imgs.push({ mediaId: await media(x.photo!), alt: x.name, caption });
       }
-      const out: Spec[] = chunks(imgs, 24).map((part, n) => ({ type: "gallery" as const, data: { heading: contd(heading, n), columns, images: part } }));
+      const out: Spec[] = chunks(imgs, 24).map((part, n) => ({ type: "gallery" as const, data: { heading: contd(heading, n), columns, shape: "portrait", images: part } }));
       if (without.length) out.push(tableSpec({ heading: withPhoto.length ? "" : heading, columns: ["Name", "Role"], rows: without.map((x) => [x.name, [x.role, x.org].filter(Boolean).join(", ")]) }));
       return out;
     };
@@ -662,7 +662,7 @@ export default async function main() {
       title: "Library Team",
       sections: [
         text(`${all.length} people keep six libraries, the catalogue and every e-resource running for the MSRIT community.`),
-        ...(await group("Leadership", c.team.leadership, "2")),
+        ...(await group("Leadership", c.team.leadership, "4")),
         ...(await group("Professional team", c.team.professional, "4")),
         ...(await group("Semi-professional team", c.team.semiProfessional, "4")),
         ...(await group("Supporting team", c.team.supporting, "4")),
